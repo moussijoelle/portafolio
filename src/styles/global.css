@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", serif;
+  --font-sans: "Source Sans 3", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-canvas: #053A45;
+  --color-ink: #f3efe6;
+  --color-muted: #b7c4c6;
+  --color-accent: #3d9b94;
+  --color-accent-soft: #0a4a56;
+}
