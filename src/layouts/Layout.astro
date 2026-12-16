@@ -18,6 +18,20 @@ const { title = 'Joelle Moussi — Desarrolladora web · Frontend / Fullstack' }
       rel="stylesheet"
     />
     <title>{title}</title>
+    <meta
+      name="description"
+      content="Portafolio de Joelle Moussi, desarrolladora web junior frontend y fullstack. Proyectos con demos reales: Astro, JavaScript, APIs y WordPress."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://joellemoussi.es/" />
+    <meta property="og:title" content={title} />
+    <meta
+      property="og:description"
+      content="Portafolio de Joelle Moussi, desarrolladora web junior frontend y fullstack. Proyectos con demos reales: Astro, JavaScript, APIs y WordPress."
+    />
+    <meta property="og:image" content="https://joellemoussi.es/foto-perfil.png" />
+    <meta property="og:locale" content="es_ES" />
+    <link rel="canonical" href="https://joellemoussi.es/" />
   </head>
   <body class="min-h-screen scroll-pt-24 bg-canvas text-ink antialiased">
     <slot />
