@@ -11,6 +11,17 @@ export const projects = [
     initial: 'M',
   },
   {
+    title: 'Galería de la vela',
+    summary:
+      'Galería de posts en React: tarjetas con imagen, título, texto y fecha. Componentes PostCard y App, datos en posts.js.',
+    tech: ['React', 'JavaScript', 'Tailwind', 'HTML'],
+    demo: 'https://moussijoelle.github.io/galeria-joelle/',
+    github: 'https://github.com/moussijoelle/galeria-joelle',
+    image: '/img/vela-acabada.jpg',
+    featured: false,
+    initial: 'V',
+  },
+  {
     title: 'Galería con API',
     summary:
       'Galería que consume una API REST: pide datos en JSON y los muestra en pantalla con JavaScript.',

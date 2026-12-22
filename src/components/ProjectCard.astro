@@ -1,5 +1,5 @@
 ---
-const { title, summary, tech, demo, github, clip, featured = false, initial } = Astro.props
+const { title, summary, tech, demo, github, clip, image, featured = false, initial } = Astro.props
 ---
 
 <article
@@ -19,6 +19,14 @@ const { title, summary, tech, demo, github, clip, featured = false, initial } = 
         autoplay
         preload="metadata"
         aria-label={`Vista previa de ${title}`}
+      />
+    </div>
+  ) : image ? (
+    <div class="bg-accent-soft">
+      <img
+        class="aspect-video w-full object-cover"
+        src={image}
+        alt={`Vista previa de ${title}`}
       />
     </div>
   ) : (
